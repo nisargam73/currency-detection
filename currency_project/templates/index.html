@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Currency Detection</title>
+</head>
+<body>
+
+<h1>AI Currency Detection</h1>
+
+<video id="video" width="300" height="250" autoplay></video>
+<br>
+<button onclick="capture()">Capture & Detect</button>
+<button onclick="resetTotal()">Reset</button>
+
+<h2 id="result">Result:</h2>
+<h2 id="total">Total Amount: ₹0</h2>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
